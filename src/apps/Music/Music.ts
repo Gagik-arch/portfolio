@@ -4,7 +4,7 @@ import type { AppProps } from '$apps/types';
 import styles from './style.module.css';
 import { APP_IMAGES } from '$utils/constants';
 
-function Music(props?:AppProps) { 
+function Music(props?: AppProps) { 
     return (
         new App({
             name: 'Music',

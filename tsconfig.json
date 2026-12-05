@@ -55,8 +55,8 @@
             "$apps/*": [
                 "./src/apps/*"
             ],
-            "$packages/*": [
-                "packages/*"
+            "$services/*": [
+                "./src/services/*"
             ],
         },
     },

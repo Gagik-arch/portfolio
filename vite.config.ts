@@ -15,6 +15,7 @@ export default defineConfig(({ mode }) => {
                 $apps: resolve(__dirname, './src/apps'),
                 $pages: resolve(__dirname, './src/pages'),
                 $packages: resolve(__dirname, './packages'),
+                $services: resolve(__dirname, './src/services'),
             },
         },
         build: {
